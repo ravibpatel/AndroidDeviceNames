@@ -60,11 +60,11 @@ supports over **50,000** devices.
 Download
 --------
 
-Download [the latest AAR](https://repo1.maven.org/maven2/org/rbsoft/android-device-names/2.2.1/android-device-names-2.2.1.aar)
+Download [the latest AAR](https://repo1.maven.org/maven2/org/rbsoft/android-device-names/2.2.2/android-device-names-2.2.2.aar)
 or grab via Gradle:
 
 ```groovy
-implementation('org.rbsoft:android-device-names:2.2.1')
+implementation('org.rbsoft:android-device-names:2.2.2')
 ```
 
 Database updates
